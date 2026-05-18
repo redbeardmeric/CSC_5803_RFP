@@ -1,0 +1,5 @@
+Scenario,Ap_mean,Av_mean,Av_variance,Equity_change_pct
+Baseline,1.7253,1.9547,2.1918,0.0
+S1: Broadband expansion (bottom-10),1.7253,1.9682,2.1679,-1.0907
+S2: Clinic placement (3 gap parishes),1.7414,1.973,2.1845,-0.3308
+S3: Combined (broadband + clinics),1.7414,1.9865,2.1609,-1.4098

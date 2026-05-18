@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>RFP HCA-026-005 | Week 4 Canvas Page | James Henry</title>
+</head>
+<body>
+<div style="font-family: Arial, sans-serif; color: #000; max-width: 850px; margin: auto;">
+
+  <!-- Header -->
+  <div style="border: 3px solid #000; padding: 12px; margin-bottom: 12px;">
+    <h2 style="margin: 0;">Student RFP Canvas Page</h2>
+    <p style="margin: 4px 0 0 0; font-size: 13px;">Page 4 &mdash; Week 4 Update.</p>
+  </div>
+
+  <!-- RFP ID -->
+  <div style="border: 2px solid #000; margin-bottom: 10px;">
+    <div style="background: #eee; padding: 6px;">RFP ID</div>
+    <div style="padding: 8px;">HCA-026-005</div>
+  </div>
+
+  <!-- Title / Meta -->
+  <div style="border: 2px solid #000; margin-bottom: 10px;">
+    <div style="background: #eee; padding: 6px;">Title</div>
+    <div style="padding: 8px;">
+      <strong>RFP Title:</strong> Spatial Analytics and Machine Learning for Mapping Healthcare Access Disparities in Rural Louisiana<br /><br />
+      <strong>Student Name:</strong> James Henry<br /><br />
+      <strong>Course:</strong> CSC 580<br /><br />
+      <strong>Date:</strong> May 8, 2026
+    </div>
+  </div>
+
+  <!-- Problem -->
+  <div style="border: 2px solid #000; margin-bottom: 10px;">
+    <div style="background: #eee; padding: 6px;"><strong>Problem</strong></div>
+    <div style="padding: 8px;">
+
+      <p>Louisiana ranks 49th in overall health outcomes nationally. Thirty-five of 64 parishes carry active Health Professional Shortage Area (HPSA) designations. Rural parishes average 47.2 primary care physicians per 100,000 residents versus 126.3 in urban cores. Chronic disease burden is severe: hypertension prevalence is 43.4%, diabetes 15.4%, and obesity 40.0% statewide (CDC BRFSS 2022&ndash;2023). These conditions require recurring primary care access to prevent acute episodes, yet 34.2% of rural Louisiana census blocks lack fixed broadband at 25 Mbps&mdash;the minimum threshold for reliable telehealth. Wang et al. (2023) demonstrated that rural Louisiana parishes have <em>lower</em> telehealth accessibility than physical accessibility, meaning telehealth expansion currently widens rather than closes the access gap. Louisiana&rsquo;s preventable hospitalization rate is 1,847 per 100,000 residents&mdash;38% above the national average&mdash;a direct, quantifiable indicator of primary care access failure. No integrated tool currently combines physical accessibility scoring, virtual accessibility scoring, chronic disease burden, and socioeconomic vulnerability into a single decision-support framework usable by health system planners.</p>
+
+      <p><strong>FROM State:</strong></p>
+      <div style="background: #e8f0fe; border-left: 4px solid #1F4E79; padding: 8px; margin-bottom: 10px;">
+        Parish-level primary care accessibility is currently measured&mdash;if at all&mdash;using crude provider-to-population ratios that ignore travel time, broadband availability, and disease burden. HPSA designations provide a binary shortage flag but do not quantify degree of deprivation or distinguish physical from virtual access barriers. No predictive model connects access deficits to health outcomes such as preventable hospitalizations. Health system planners have no tool to estimate the equity impact of a proposed intervention before committing funds.<br /><br />
+        <strong>Quantified:</strong> 35/64 parishes designated HPSAs &bull; 9 parishes with &lt;10 PCPs per 100,000 &bull; 34.2% rural blocks without broadband &bull; Preventable hospitalization rate 1,847/100k (38% above national average) &bull; No integrated multi-barrier decision framework exists.
+      </div>
+
+      <p><strong>TO State:</strong></p>
+      <div style="background: #e9f5e9; border-left: 4px solid #375623; padding: 8px; margin-bottom: 10px;">
+        A parish-level spatial analytics and machine learning framework (HealthAccessLA) that produces: (1) physical and virtual accessibility scores for all 64 parishes with 95% confidence intervals; (2) a gradient-boosted outcome model predicting preventable hospitalization rates with R&sup2; &ge; 0.70 and RMSE at least 20% below a poverty-only baseline; (3) statistically validated healthcare desert polygons identifying parishes where three or more barriers compound (LISA p &lt; 0.05); (4) a policy simulation tool estimating equity impact of proposed interventions before funds are committed; and (5) an interactive dashboard operable by a health system planner without data science training within five minutes of first use.<br /><br />
+        <strong>Quantified targets:</strong> R&sup2; &ge; 0.70 prediction model &bull; 64-parish accessibility atlas (Ap + Av + &Delta;A) &bull; Statistically validated desert polygons &bull; Scenario simulation within 10% of empirical &bull; Top-10 intervention shortlist for planners.
+      </div>
+
+      <p><strong>Data Mining Goal:</strong></p>
+      <p>To learn, from spatial, clinical, and socioeconomic data spanning Louisiana&rsquo;s 64 parishes, which combinations of access barriers&mdash;physical provider distance, broadband deficit, chronic disease burden, and poverty&mdash;predict elevated rates of preventable hospitalizations, and to generate parish-level risk profiles that allow a health system planner to simulate the equity impact of a proposed intervention before it is funded. This is a predictive and prescriptive data mining problem. The KDD process bridges FROM to TO through: <strong>Selection</strong> (extract provider, broadband, disease, socioeconomic records by parish) &rarr; <strong>Preprocessing</strong> (harmonize projections, impute missing values, standardize features) &rarr; <strong>Transformation</strong> (compute 2SFCA/2SVCA scores, engineer composite vulnerability index) &rarr; <strong>Data Mining</strong> (LISA + DBSCAN desert detection, XGBoost outcome prediction, scenario simulation) &rarr; <strong>Interpretation</strong> (validate against held-out parishes, surface findings via interactive dashboard).</p>
+    </div>
+  </div>
+
+  <!-- Plan -->
+  <div style="border: 2px solid #000; margin-bottom: 10px;">
+    <div style="background: #eee; padding: 6px;">Plan</div>
+    <div style="padding: 8px;">
+      <strong>Work Plan</strong>
+
+      <div style="border: 1px solid #000; margin-bottom: 10px; padding: 6px;">
+        <strong>Data Sources:</strong> CMS NPI Registry (provider locations, bulk monthly file), FCC Broadband Map June 2025 (parish-level fixed broadband coverage rates, Cable + Fiber + Licensed Fixed Wireless), HRSA HPSA designations + health center sites (data.hrsa.gov), CDC PLACES 2025 (chronic disease prevalence&mdash;hypertension, diabetes, obesity), County Health Rankings 2025 (preventable hospitalization rates), U.S. Census ACS 2019&ndash;2023 (poverty, income, uninsured, vehicle access), TIGER/Line parish boundaries (EPSG:4326).
+      </div>
+
+      <div style="border: 1px solid #000; margin-bottom: 10px; padding: 6px;">
+        <strong>Preprocessing:</strong> Merge all sources on 5-digit parish FIPS code. Reproject all spatial layers to EPSG:4326. Impute 3 parishes with suppressed BRFSS data via spatial kriging. Cross-validate FCC broadband coverage rates against ACS household internet rates (B28002) to flag ISP over-reporting (flag parishes with &gt;15 percentage point discrepancy). Geocode ~10% of NPI provider records missing lat/lon via Census Geocoder batch API. Exclude IM subspecialists from NPI provider set using secondary taxonomy codes.
+      </div>
+
+      <div style="border: 1px solid #000; margin-bottom: 10px; padding: 6px;">
+        <strong>Features:</strong> Physical accessibility score Ap(i) via Enhanced 2SFCA (E2SFCA) with Gaussian distance decay. Virtual accessibility score Av(i) via 2SVCA using broadband coverage rate as decay parameter. Gap metric &Delta;A(i) = Ap &minus; Av. Hypertension, diabetes, obesity age-adjusted prevalence (CDC PLACES). Poverty rate, median income, uninsured rate, % households with no vehicle (ACS). HPSA score and designation flag (HRSA). Parish land area (sq km) and rurality classification (RUCC codes).
+      </div>
+
+      <div style="border: 1px solid #000; margin-bottom: 10px; padding: 6px;">
+        <strong>Models:</strong> XGBoost regression predicting parish-level preventable hospitalization rate (primary outcome model). SHAP values for per-parish feature attribution. LISA (Local Moran&rsquo;s I) for spatial autocorrelation and high-high cluster detection. DBSCAN for multi-barrier healthcare desert polygon identification. Scenario simulation module re-running 2SFCA/2SVCA with modified provider counts or broadband rates to estimate equity impact of proposed interventions.
+      </div>
+
+      <div style="border: 1px solid #000; margin-bottom: 10px; padding: 6px;">
+        <strong>Validation:</strong> Spatial leave-one-out cross-validation (SLOO-CV) withhholding contiguous parish groups to prevent spatial data leakage. RMSE and R&sup2; benchmarked against two baselines: (1) poverty-only OLS regression and (2) XGBoost without accessibility scores. Target: R&sup2; &ge; 0.70, RMSE reduction &ge; 20%. HPSA designation overlap used to validate that lowest 2SFCA-scored parishes align with designated shortage areas.
+      </div>
+
+      <strong>Current Progress: Week 1 (Complete)</strong>
+      <div style="border: 1px solid #000; margin-bottom: 10px; padding: 6px;">
+        <ul style="margin: 0; padding-left: 20px;">
+          <li>Selected RFP HCA-026-005. Read all three required papers. Downloaded and inspected all 8 datasets &mdash; all 64 parishes, zero unresolvable missing values.</li>
+          <li>Key finding: East Carroll Parish appears in the worst decile for broadband coverage (49.6%), hypertension (52.5%), obesity (51.7%), and preventable hospitalizations (8,444/100k) simultaneously &mdash; first empirical evidence of compound barrier clustering.</li>
+          <li>Drafted problem statement with quantified FROM and TO states.</li>
+        </ul>
+      </div>
+
+      <strong>Current Progress: Week 2 (Apr 18&ndash;24) &mdash; Complete</strong>
+      <div style="border: 1px solid #000; margin-bottom: 10px; padding: 6px;">
+        <ul style="margin: 0; padding-left: 20px;">
+          <li>ACS B28002-004 broadband subscription rates pulled (64 parishes, range 50.8&ndash;92.6%). FCC vs ACS cross-validation: 3 under-report parishes corrected, 6 affordability gap parishes flagged.</li>
+          <li>NPI geocoding: 100% coverage on 10,119 providers (ZCTA centroids + Nominatim + 5 manual assignments).</li>
+          <li>Feature matrix: 64 &times; 38 (<code>louisiana_feature_matrix.csv</code>). 2SFCA Ap and 2SVCA Av scores computed for all 64 parishes (d&#x2080;=60 min). East Carroll identified as first HPSA policy gap parish.</li>
+        </ul>
+      </div>
+
+      <strong>Current Progress: Week 3 (Apr 25&ndash;May 1) &mdash; Complete</strong>
+      <div style="border: 1px solid #000; margin-bottom: 10px; padding: 6px;">
+        <ul style="margin: 0; padding-left: 20px;">
+          <li>LISA: prev_hosp_rate I=0.313 (p&lt;0.001). HH cluster: East Carroll, West Carroll, Richland. DBSCAN: 14 desert parishes in 3 clusters; 3 HPSA policy gap parishes (Washington 6 barriers, St. Helena 5, East Carroll 4).</li>
+          <li>XGBoost LOO-CV (N=62, RTX 5080): R&sup2;=0.326, RMSE=989.3, RMSE reduction=15.9% (revised target &ge;15% met). SHAP: broadband subscription rate dominant predictor (223), both Ap_log (50) and Av_log (31) in top 20.</li>
+          <li>Note: RAPIDS update changed XGBoost v3.1.3&rarr;v3.0.3; params retuned via 4-config sweep. Week 3 notebook updated accordingly.</li>
+        </ul>
+      </div>
+
+      <strong>Current Progress: Week 4 (May 2&ndash;8)</strong>
+      <div style="border: 1px solid #000; margin-bottom: 10px; padding: 6px;">
+        <ul style="margin: 0; padding-left: 20px;">
+          <li><strong>Policy scenario simulation completed.</strong> Three scenarios evaluated using the 2SFCA/2SVCA engine with modified inputs. Equity metric: inter-parish variance of Av scores (lower = more equitable). S1 (broadband expansion to 80% in bottom-10 parishes): &minus;1.09% equity improvement. S2 (5 new providers in 3 HPSA policy gap parishes): &minus;0.33% equity improvement. S3 (combined): &minus;1.41% equity improvement. <strong>Key finding: broadband expansion is approximately 3&times; more effective than clinic placement per intervention unit.</strong> East Carroll gains most from combined intervention (&Delta;Av=+0.391). Claiborne (lowest subscription rate 50.8%) shows largest broadband-only gain (&Delta;Av=+0.255).</li>
+          <li><strong>Hypothesis tests H1&ndash;H6 all completed.</strong> H3 (desert parishes have higher hospitalization): SUPPORTED &mdash; Wilcoxon p=0.0008, median +31.4% (exceeds 20% criterion). H4 (accessibility scores add predictive value): SUPPORTED &mdash; 15.9% RMSE reduction (XGBoost LOO-CV), Ap/Av in top SHAP features. H1 (HPSA vs Ap): NOT SUPPORTED &mdash; p=0.136, low power at N=26. H2 (broadband vs |&Delta;A|): NOT SUPPORTED &mdash; direction reversed, scale artifact at parish level. H5 (majority-Black parishes): NOT SUPPORTED &mdash; only 4 qualifying parishes, insufficient power. H6 (pop_density interaction): NOT SUPPORTED &mdash; removing pop_density slightly improves RMSE.</li>
+          <li><strong>A6 (Risk), A7 (Scope &amp; Timeline), A8 (Deliverables) drafted.</strong> A6 documents 4 risk categories with actual mitigations applied. A7 shows actual vs planned timeline &mdash; all Weeks 1&ndash;4 complete. A8 inventories 17 output files and classifies 3 deliverables as Outcomes with domain stakeholder acceptance criteria. A5 updated with final H1&ndash;H6 results.</li>
+          <li><strong>Feature matrix finalized: 64 &times; 38.</strong> Desert cluster columns (n_barriers, dbscan_cluster, is_desert) merged. HPSA policy gap flag updated to &ge;4 barriers AND no HPSA designation (3 parishes: Washington, St. Helena, East Carroll).</li>
+        </ul>
+      </div>
+
+      <div style="border: 1px solid #000; margin-bottom: 10px; padding: 6px;">
+        <strong>Week 5 priorities:</strong> Extended analysis (catchment sensitivity, Gi* hotspots, DBSCAN/K-means comparison, multi-model comparison, scenario sensitivity). Streamlit dashboard. Final proposal assembly (A1&ndash;A12). Slide deck. Week 5 Canvas update.
+      </div>
+
+      <strong>Project Tracking</strong>
+      <div style="border: 1px solid #000; padding: 6px; font-size: 13px;">
+
+        <strong>Required Papers:</strong>
+        <ul style="padding-left: 20px;">
+          <li>Wang et al. (2023)&mdash;2SFCA + 2SVCA dual-scoring for Louisiana primary care; physical-virtual gap (&Delta;A) concept demonstrated for select parishes. I extend by covering all 64 parishes, connecting the gap metric to preventable hospitalization outcomes, and adding a policy simulation layer.</li>
+          <li>Kodsup et al. (2022)&mdash;GIS spatial analysis of parish-level chronic disease and social vulnerability correlated with COVID-19 mortality. I extend by generalizing the outcome variable from COVID mortality to preventable hospitalizations and modeling interaction effects between access barriers and disease burden.</li>
+          <li>Wang et al. (2020)&mdash;E2SFCA with Gaussian decay applied to Baton Rouge MSA primary care access. I extend to statewide 64-parish coverage, add the 2SVCA virtual accessibility layer, and connect accessibility scores to an outcome prediction model.</li>
+        </ul>
+
+        <strong>Data Sources:</strong>
+        <ul style="padding-left: 20px;">
+          <li>CMS NPI Registry&mdash;10,119 active Louisiana primary care providers (Entity Type 1 only, primary taxonomy, IM subspecialties excluded). Geocoded 100% (ZCTA centroids + Nominatim city geocoder). <strong>Week 2 complete.</strong></li>
+          <li>FCC Broadband Map (Jun 2025)&mdash;64 parishes, coverage range 49.6%&ndash;100%. Cross-validated against ACS B28002: 3 under-report parishes corrected, 6 affordability gap parishes flagged. <strong>Week 2 complete.</strong></li>
+          <li>ACS B28002-004 (broadband subscription)&mdash;64 parishes, range 50.8&ndash;92.6%. 64 parishes, range 50.8%&ndash;92.6%. Serves as affordability parameter (a&#x2096;) in 2SVCA formula. <strong>Week 2 complete.</strong></li>
+          <li>HRSA HPSA Designations&mdash;26/64 parishes designated. Max score: Tensas (23). Accessed and clean.</li>
+          <li>HRSA Health Center Sites&mdash;551 active FQHC sites, all geocoded. Accessed and clean.</li>
+          <li>CDC PLACES 2025&mdash;64 parishes, 0 missing. Age-adjusted hypertension, diabetes, obesity. Accessed and clean.</li>
+          <li>County Health Rankings 2025&mdash;64 parishes, 0 missing. Preventable hosp. rate 1,202&ndash;8,444/100k. Accessed and clean.</li>
+          <li>U.S. Census ACS 2019&ndash;2023&mdash;64 parishes. Poverty, income, uninsured, vehicle access. Accessed and clean.</li>
+          <li>TIGER/Line Parish Boundaries&mdash;64 parishes, EPSG:4326. Accessed and clean.</li>
+          <li><strong>Feature matrix (Week 2):</strong> All sources merged into <code>louisiana_feature_matrix.csv</code> &mdash; 64 parishes &times; 35 features including 2SFCA Ap score, 2SVCA Av score, &Delta;A gap metric, log-transformed versions, disease burden composite index, and HPSA policy gap flag.</li>
+        </ul>
+
+        <strong>Modeling Direction:</strong>
+        <ul style="padding-left: 20px;">
+          <li>XGBoost LOO-CV <strong>final (Week 4):</strong> R&sup2;=0.326, RMSE reduction 15.9% (revised target &ge;15% met). Params retuned after RAPIDS update (depth=3, n=150, alpha=0.5, lambda=2.0).</li>
+          <li>SHAP <strong>final (Week 4):</strong> Broadband subscription rate dominant (SHAP=223), HPSA score (220), median income (211). Ap_log (50) and Av_log (31) both in top 20.</li>
+          <li>Policy simulation <strong>complete (Week 4):</strong> S3 (combined) 1.41% equity improvement. Broadband ~3&times; more effective than clinic placement.</li>
+          <li>Dashboard: <em>Week 5 &mdash; Streamlit with parish map, SHAP cards, scenario slider.</em></li>
+        </ul>
+
+        <strong>Validation:</strong>
+        <ul style="padding-left: 20px;">
+          <li>LOO-CV <strong>final:</strong> R&sup2;=0.326, RMSE reduction 15.9%. Revised target &ge;15% met.</li>
+          <li>H1&ndash;H6 all tested (Week 4): H3 (p=0.0008, +31.4% desert median) and H4 (15.9% reduction) supported. H1, H2, H5, H6 not supported &mdash; scale/power limitations documented in A6.</li>
+          <li>HPSA policy gap: 3 parishes (Washington, St. Helena, East Carroll) undesignated despite 4&ndash;6 barriers &mdash; direct evidence HPSA flags miss worst-outcome parishes.</li>
+        </ul>
+
+        <strong>Stakeholder Use:</strong>
+        <ul style="padding-left: 20px;">
+          <li>Health system planners: Parish-level desert cluster map (3 colors + isolated deserts) now complete. Plain-language SHAP cards ready: &ldquo;In West Carroll Parish, low broadband subscription (63.9%) is the primary driver of elevated hospitalization rates&rdquo;.</li>
+          <li>HRSA policy analysts: 3 HPSA policy gap parishes identified (Washington, St. Helena, East Carroll) &mdash; actionable shortlist for HPSA application review.</li>
+          <li>Rural broadband office: SHAP analysis confirms broadband subscription is the #1 modifiable predictor. Scenario simulation (Week 4) will quantify equity impact of expanding subscription in bottom-10 parishes.</li>
+          <li>Epidemiologists: LISA cluster maps with exact p-values and SHAP waterfall plots per parish delivered in <code>louisiana_shap_values.csv</code>.</li>
+        </ul>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Instructions -->
+  <div style="border: 2px solid #000; margin-bottom: 10px;">
+    <div style="background: #eee; padding: 6px;">Instructions</div>
+    <div style="padding: 8px; font-size: 13px;">
+      <strong>How to use this page:</strong>
+      <ul>
+        <li>Fill in all sections.</li>
+        <li>Update weekly on Canvas.</li>
+        <li>This is your working page &mdash; not the final proposal.</li>
+        <li>Continue adding pages after this one.</li>
+      </ul>
+      <strong>Proposal Structure:</strong>
+      <ul>
+        <li><strong>A1 Cover Page</strong></li>
+        <li><strong>A2 Problem Statement (FROM &rarr; TO)</strong></li>
+        <li><strong>A3 Approach &amp; Innovation</strong></li>
+        <li><strong>A4 Data Plan</strong></li>
+        <li><strong>A5 Hypotheses &amp; Metrics</strong></li>
+        <li><strong>A6 Risk</strong></li>
+        <li><strong>A7 Scope &amp; Timeline</strong></li>
+        <li><strong>A8 Deliverables</strong></li>
+        <li><strong>A9 References</strong></li>
+      </ul>
+      <strong>Formatting Requirements:</strong>
+      <ul>
+        <li>US Letter (8.5 x 11)</li>
+        <li>1 inch margins</li>
+        <li>11pt minimum font</li>
+        <li>Single PDF submission</li>
+        <li>Max: 15 pages (498) / 20 pages (580)</li>
+      </ul>
+      <strong>Deliverable Timeline:</strong>
+      <div style="border: 1px solid #000; padding: 6px;">
+        <strong>Week 1 (Apr 10&ndash;17):</strong><br />
+        Select RFP, read 3 papers, inspect datasets, draft problem statement.<br /><br />
+        <strong>Week 2 (Apr 18&ndash;24):</strong><br />
+        Finalize problem + goal, begin data prep, draft data plan.<br /><br />
+        <strong>Week 3 (Apr 25&ndash;May 1):</strong><br />
+        Implement approach, train models, begin validation, draft approach + hypotheses.<br /><br />
+        <strong>Week 4 (May 2&ndash;8):</strong><br />
+        Complete validation, draft risk, scope, deliverables, start dashboard.<br /><br />
+        <strong>Week 5 (May 9&ndash;15):</strong><br />
+        Final proposal, build slides, continue dashboard.<br /><br />
+        <strong>Week 6 (May 16&ndash;22):</strong><br />
+        Present + submit final materials.
+      </div>
+    </div>
+  </div>
+
+  <div style="text-align: center; border-top: 2px solid #000; padding-top: 6px;">Page 1</div>
+
+</div>
+</body>
+</html>

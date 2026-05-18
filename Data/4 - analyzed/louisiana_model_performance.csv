@@ -1,0 +1,6 @@
+model,n,r2_loo,rmse_loo,rmse_reduction_pct
+Baseline (poverty-only OLS),62,0.0457,1176.7,0.0
+Ridge regression (primary),62,0.3844,945.1,19.7
+Random Forest,62,0.3221,991.8,15.7
+XGBoost (interpretability),62,0.3256,989.3,15.9
+XGBoost + spatial lags,62,0.3262,988.8,16.0

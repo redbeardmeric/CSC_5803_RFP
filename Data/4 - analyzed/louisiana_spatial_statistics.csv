@@ -1,0 +1,4 @@
+variable,morans_I,p_value,n_permutations,significant,note
+prev_hosp_rate,0.313,0.0,9999,True,"Global Moran I, 9999 permutations, p<0.001 (stated in proposal A3)"
+disease_burden_index,0.266,0.001,9999,True,"Global Moran I, 9999 permutations, p=0.001 (stated in PPT slide 11)"
+Ap_log,,0.11,9999,False,"Not significant at parish-centroid scale (d0 sweep artifact, p=0.110)"

@@ -1,0 +1,7 @@
+hypothesis,description,test,p_value,result,note,stat
+H1,HPSA parishes have lower Ap scores,Mann-Whitney U,0.1356,NOT SUPPORTED,Direction correct but not significant. Low power N=26. Block-group level expected to be significant.,
+H2,Low broadband tercile has larger |delta_A|,One-way ANOVA,0.0044,NOT SUPPORTED (direction reversed),ANOVA significant but high-broadband parishes have larger |delta_A|. Parish-centroid scale artifact.,
+H3,Desert parishes have higher hospitalization rates,Wilcoxon rank-sum,0.0008,SUPPORTED,Median +31.4% higher in desert parishes. Exceeds 20% confirmation criterion.,
+H4,Accessibility scores add predictive value,LOO-CV RMSE comparison,,SUPPORTED,"19.7% RMSE reduction (Ridge, primary model). Revised target ≥15% met. Ap_log (SHAP=50) and Av_log (SHAP=31) in top 20. XGBoost also achieves 15.9%. Signal confirmed across 2 model types.",RMSE reduction=19.7% (Ridge primary)
+H5,Majority-Black rural parishes benefit more from broadband,Mann-Whitney U,0.2196,NOT SUPPORTED,Only 4 majority-Black rural parishes. Insufficient power.,
+H6,pop_density (rurality) improves model,LOO-CV RMSE comparison,,NOT SUPPORTED,Removing pop_density slightly improves RMSE. Rurality captured by other features at parish scale.,

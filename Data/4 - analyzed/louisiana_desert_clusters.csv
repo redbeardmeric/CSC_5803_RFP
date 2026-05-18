@@ -1,0 +1,65 @@
+parish_fips,parish_name,n_barriers,dbscan_cluster,is_desert,kmeans_k3,kmeans_k4
+22019,Calcasieu,0,-99,0,,
+22111,Union,3,0,1,2.0,3.0
+22105,Tangipahoa,0,-99,0,,
+22021,Caldwell,0,-99,0,,
+22107,Tensas,3,2,1,2.0,3.0
+22049,Jackson,3,0,1,0.0,1.0
+22043,Grant,0,-99,0,,
+22061,Lincoln,3,0,1,0.0,1.0
+22053,Jefferson Davis,0,-99,0,,
+22055,Lafayette,0,-99,0,,
+22113,Vermilion,0,-99,0,,
+22035,East Carroll,4,2,1,1.0,2.0
+22037,East Feliciana,0,-99,0,,
+22087,St. Bernard,0,-99,0,,
+22047,Iberville,0,-99,0,,
+22083,Richland,0,-99,0,,
+22099,St. Martin,0,-99,0,,
+22027,Claiborne,5,0,1,1.0,0.0
+22039,Evangeline,0,-99,0,,
+22097,St. Landry,0,-99,0,,
+22077,Pointe Coupee,0,-99,0,,
+22059,LaSalle,0,-99,0,,
+22119,Webster,3,0,1,2.0,3.0
+22093,St. James,0,-99,0,,
+22075,Plaquemines,0,-99,0,,
+22067,Morehouse,3,-1,1,2.0,3.0
+22079,Rapides,0,-99,0,,
+22009,Avoyelles,3,-1,1,1.0,2.0
+22127,Winn,0,-99,0,,
+22115,Vernon,0,-99,0,,
+22025,Catahoula,0,-99,0,,
+22007,Assumption,0,-99,0,,
+22031,De Soto,0,-99,0,,
+22017,Caddo,0,-99,0,,
+22081,Red River,3,1,1,1.0,2.0
+22117,Washington,6,-1,1,1.0,0.0
+22085,Sabine,0,-99,0,,
+22051,Jefferson,0,-99,0,,
+22103,St. Tammany,0,-99,0,,
+22023,Cameron,0,-99,0,,
+22033,East Baton Rouge,0,-99,0,,
+22045,Iberia,0,-99,0,,
+22069,Natchitoches,0,-99,0,,
+22109,Terrebonne,0,-99,0,,
+22013,Bienville,5,1,1,0.0,0.0
+22015,Bossier,0,-99,0,,
+22003,Allen,0,-99,0,,
+22073,Ouachita,0,-99,0,,
+22095,St. John the Baptist,0,-99,0,,
+22091,St. Helena,5,-1,1,1.0,2.0
+22125,West Feliciana,0,-99,0,,
+22101,St. Mary,0,-99,0,,
+22057,Lafourche,0,-99,0,,
+22123,West Carroll,0,-99,0,,
+22029,Concordia,0,-99,0,,
+22063,Livingston,0,-99,0,,
+22121,West Baton Rouge,0,-99,0,,
+22065,Madison,3,2,1,2.0,3.0
+22071,Orleans,0,-99,0,,
+22005,Ascension,0,-99,0,,
+22001,Acadia,0,-99,0,,
+22089,St. Charles,0,-99,0,,
+22011,Beauregard,0,-99,0,,
+22041,Franklin,0,-99,0,,

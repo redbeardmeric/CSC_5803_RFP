@@ -1,0 +1,5 @@
+indicator,prevalence_pct,state,source
+ckd,4.35,Louisiana,CDC BRFSS 2022-2023 Average (State Level)
+diabetes,15.4,Louisiana,CDC BRFSS 2022-2023 Average (State Level)
+hypertension,43.4,Louisiana,CDC BRFSS 2022-2023 Average (State Level)
+obesity,40.0,Louisiana,CDC BRFSS 2022-2023 Average (State Level)
